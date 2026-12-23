@@ -22,3 +22,10 @@ Para atualizar (por exemplo, com uma nova CAOP):
 2. `python dados/gerar_base_cp.py <pasta de trabalho> <pasta de trabalho>/out`
 3. `python dados/gerar_ficheiros.py <pasta de trabalho>/out/cp_freguesia.json docs/cp`
 4. `node build.js` e publicar.
+
+## Versão em inglês
+
+- Endereço: https://amcalexandre.github.io/diagnostico-pronto-a-vender/en/ (ligação «English» / «Português» no topo de cada página).
+- A tradução está toda em `en.js`; o `node build.js` gera `docs/index.html` (português) e `docs/en/index.html` (inglês) a partir do mesmo `index.html`.
+- Se um texto português mudar no `index.html`, o build falha e diz que tradução deixou de coincidir: corrige-se a entrada correspondente em `en.js`. No fim avisa também se ficou texto português na página inglesa.
+- Os nomes de concelhos e freguesias ficam em português nas duas versões.
